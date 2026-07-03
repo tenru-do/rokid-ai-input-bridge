@@ -29,6 +29,10 @@ This is a prototype. It works in the original developer environment, but it is n
 
 It still needs tuning. In particular, Gemini API quota/billing and request pacing matter a lot. Without sufficient Gemini API quota or billing support for the selected model, users may see frequent `429` errors.
 
+Read the release notes before trying the apps:
+
+- `RELEASE_NOTES.md`
+
 Important limitations:
 
 - The source is intentionally minimal and may require manual Android SDK build steps.
@@ -38,6 +42,9 @@ Important limitations:
 - Calendar access requires Android calendar permissions on the phone.
 - Mail support currently uses Android notification access, not full Gmail mailbox access.
 - Voice input behavior may depend on the phone/glasses microphone stack and Android speech services.
+- Google Workspace integration is not a full server-side Workspace/Gmail API integration. Calendar/mail behavior depends on data exposed locally to the companion phone app.
+- Network behavior depends heavily on Wi-Fi/tethering/router settings. Some networks may block the phone-side local HTTP server used by the glasses app.
+- This is not suitable for safety-critical, medical, legal, financial, emergency, or production use.
 
 ## Secrets and personal data
 
@@ -67,6 +74,7 @@ See also:
 - `docs/ASSETS.md`
 - `docs/BUILDING.md`
 - `docs/KNOWN_LIMITATIONS.md`
+- `RELEASE_NOTES.md`
 
 ## Apps
 
