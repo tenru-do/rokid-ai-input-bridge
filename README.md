@@ -1,5 +1,8 @@
 # Rokid AI Input Bridge
 
+> [!CAUTION]
+> **Deprecated / 非推奨:** この旧版のスマホ–グラス間ローカルHTTPブリッジには共有トークン認証がありません。新規利用・再配布は避け、認証を追加した後継版 [電脳秘書ロキ](https://github.com/tenru-do/dennou-hisho-loki) を使用してください。旧版を使う場合も、公衆Wi-Fiではなく信頼できる個人LANだけに限定してください。
+
 Experimental Android apps for using a Rokid glasses device as a keyboard/voice-driven Gemini assistant.
 
 This project is a cleaned public snapshot of a personal prototype. It is not an official Rokid product and is not affiliated with Rokid, Google, or Gemini.
